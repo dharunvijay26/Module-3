@@ -15,9 +15,10 @@ To write a Python program that accepts a string and removes the character at a s
 8. Print the final result.
 
 ## 💻 Program
+```python
 def joinstring(text):
     print( "-".join(text))
-
+```
 ## Output
 <img width="1004" height="268" alt="image" src="https://github.com/user-attachments/assets/cba5e2d7-5731-41e2-b179-99639d0b7335" />
 
